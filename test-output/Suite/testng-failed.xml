@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="DummyProjectAmazon.Search">
+        <methods>
+          <include name="search1"/>
+        </methods>
+      </class> <!-- DummyProjectAmazon.Search -->
+      <class name="DummyProjectAmazon.Login">
+        <methods>
+          <include name="login1"/>
+        </methods>
+      </class> <!-- DummyProjectAmazon.Login -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
